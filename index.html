@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhijeet & Samiksha | Wedding Invitation</title>
+    <meta name="description" content="You are cordially invited to the wedding of Premsing & Bhavna on Sunday, 26th April 2026.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Allura&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Temple Doors Entry Animation -->
+    <div id="temple-doors">
+        <div class="door door-left">
+            <div class="door-panel"></div>
+        </div>
+        <div class="door door-right">
+            <div class="door-panel"></div>
+        </div>
+    </div>
+    <!-- Fixed Background -->
+    <div class="fixed-background"></div>
+
+    <!-- Floating Particles Layer -->
+    <div class="particles" id="particles"></div>
+
+    <!-- 🎵 Background Music -->
+    <audio id="bgMusic" loop autoplay preload="auto">
+        <source src="shehnai.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Toggle Button -->
+    <button class="music-toggle" id="musicToggle" aria-label="Toggle Music">
+        <div class="music-icon">
+            <span class="music-note">🎵</span>
+            <span class="music-label">Tap for Music</span>
+        </div>
+        <div class="music-ring"></div>
+    </button>
+
+    <!-- Scrollable Content Container -->
+    <main class="content-container">
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- FRAME 1: Title Screen                  -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="screen intro-screen" id="intro">
+            <div class="ornament-top"></div>
+            <div class="ganesha-wrapper anim-scale-in">
+                <div class="aura-rays"></div>
+                <img src="ganesha.png" alt="Lord Ganesha" class="ganesha-img">
+            </div>
+            <h3 class="religious-invocation anim-fade-up" data-delay="300">|| Shree Ganeshay Namah ||</h3>
+
+            <div class="divider-line anim-expand" data-delay="700"></div>
+
+            <h2 class="sub-title anim-fade-up" data-delay="900">Wedding Invitation</h2>
+            
+            <div class="names anim-fade-up" data-delay="1100">
+                <h1>Abhijeet</h1>
+                <p class="connector-text">weds</p>
+                <h1>Samiksha</h1>
+            </div>
+            <div class="scroll-indicator anim-fade-up" data-delay="1500" id="scrollIndicator">
+                <span class="scroll-text">Scroll Down</span>
+                <div class="scroll-arrow">↓</div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- FRAME 2: Countdown Timer               -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="screen countdown-screen" id="countdown-section">
+            <h2 class="section-title anim-fade-up">Save the Date</h2>
+            <div class="countdown-wrapper anim-scale-in" data-delay="200">
+                <div class="countdown-box">
+                    <span class="countdown-number" id="cd-days">00</span>
+                    <span class="countdown-label">Days</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-box">
+                    <span class="countdown-number" id="cd-hours">00</span>
+                    <span class="countdown-label">Hours</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-box">
+                    <span class="countdown-number" id="cd-minutes">00</span>
+                    <span class="countdown-label">Minutes</span>
+                </div>
+                <div class="countdown-separator">:</div>
+                <div class="countdown-box">
+                    <span class="countdown-number" id="cd-seconds">00</span>
+                    <span class="countdown-label">Seconds</span>
+                </div>
+            </div>
+            <p class="countdown-sub anim-fade-up" data-delay="400">Until the big day!</p>
+        </section>
+
+
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- FRAME 4: Wedding Ceremony Details      -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="screen quote-screen" id="ceremony">
+            <h2 class="section-title anim-fade-up">Wedding Ceremony</h2>
+
+            <div class="event-card highlight anim-card-rise" data-delay="200">
+                <div class="stagger-list">
+                    <p class="main-host">Shrimati Arti Santoshlal Jaiswal</p>
+                    <div class="card-divider"></div>
+                    <p class="invite-text">
+                        Cordially invite you to grace the auspicious occasion of the<br>
+                        wedding ceremony of their beloved son
+                    </p>
+                    <h4 class="couple-name">Abhijeet</h4>
+                    <p class="connector-text small">with</p>
+                    <h4 class="couple-name">Samiksha</h4>
+                    <div class="card-divider"></div>
+                    <p class="sub-text">Daughter of Sadhana Ravikishor Jaiswal</p>
+                    <p class="sub-text">(Akot)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- FRAME 5: Events                        -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="screen events-screen" id="events">
+            <h2 class="section-title anim-fade-up">Events</h2>
+
+            <div class="event-card anim-card-rise" data-delay="200">
+                <div class="event-icon">🌼</div>
+                <h3 class="event-title">Haldi Ceremony</h3>
+                <p class="event-date">Saturday, 11th July 2026</p>
+                <p class="event-time">1:00 PM onwards</p>
+                <div class="card-divider"></div>
+                <div class="event-icon">🥁</div>
+                <h3 class="event-title">Sangeet Ceremony</h3>
+                <p class="event-date">Saturday, 11th July 2026</p>
+                <p class="event-time">7:00 PM onwards</p>
+                <div class="card-divider"></div>
+                <p class="venue-label">At</p>
+                <p class="event-venue">Nandanvan Palace, Chikhaldara road, Paratwada</p>
+            </div>
+
+            <div class="event-card highlight anim-card-rise" data-delay="400">
+                <div class="event-icon">💍</div>
+                <h3 class="event-title">Wedding Ceremony</h3>
+                <p class="event-date">Sunday, 12th July 2026</p>
+                <p class="event-time">Muhurat – 12:00 PM</p>
+                <div class="card-divider"></div>
+                <p class="venue-label">❖ Venue ❖</p>
+                <a href="https://www.google.com/maps/place/NANDANVAN+PALACE/@21.3133727,77.5019789,17z/data=!4m14!1m7!3m6!1s0x3bd6f58ca176fd6b:0xd0bf27b5c80329a2!2sNANDANVAN+PALACE!8m2!3d21.3133677!4d77.5045538!16s%2Fg%2F11fm428f8x!3m5!1s0x3bd6f58ca176fd6b:0xd0bf27b5c80329a2!8m2!3d21.3133677!4d77.5045538!16s%2Fg%2F11fm428f8x?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="event-venue map-link">
+                    Nandanvan Palace,<br>Infront of Rangoli Lawns,<br>Chikhaldara road, Paratwada (M.S.)
+                    <span class="click-hint">📍 Tap to Open Google Maps</span>
+                </a>
+            </div>
+
+            <p class="special-note anim-fade-up" data-delay="600">Jaiswal Family Warmly welcomes you.</p>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- FRAME 6: Invitees & Associates         -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="screen hosts-screen" id="hosts">
+            <div class="event-card anim-card-rise">
+                <p class="subsection-title anim-fade-up">❖ Invitees ❖</p>
+                <div class="centered-list stagger-list">
+                    <p>Shrimati Arti Santoshlal Jaiswal</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- FRAME 7: Google Maps Venue             -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="screen venue-screen" id="final-venue">
+            <h2 class="section-title anim-fade-up" style="font-size: 1.8rem; letter-spacing: 2px;">❖ Venue Location ❖</h2>
+            
+            <div class="map-container anim-card-rise" data-delay="200">
+                <div class="map-frame">
+                    <iframe
+                        src="https://www.google.com/maps?q=21.3133727,77.5019789&z=17&output=embed"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                
+                <div class="map-details">
+                    <p class="venue-address">
+                        <strong>Nandanvan Palace</strong><br>
+                        Infront of Rangoli Lawns, Chikhaldara road, Paratwada (M.S.)
+                    </p>
+                    <a href="https://www.google.com/maps/place/NANDANVAN+PALACE/@21.3133727,77.5019789,17z/data=!3m1!4b1!4m14!1m7!3m6!1s0x3bd6f58ca176fd6b:0xd0bf27b5c80329a2!2sNANDANVAN+PALACE!8m2!3d21.3133677!4d77.5045538!16s%2Fg%2F11fm428f8x!3m5!1s0x3bd6f58ca176fd6b:0xd0bf27b5c80329a2!8m2!3d21.3133677!4d77.5045538!16s%2Fg%2F11fm428f8x?entry=ttu&g_ep=EgoyMDI2MDUxMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="cta-button nav-button">
+                        <span class="icon">📍</span>
+                        <span class="text">Navigate Now</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- FRAME 8: Footer                        -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="screen footer-screen" id="footer">
+            <div class="footer-content anim-fade-up">
+                <div class="ornament-divider"></div>
+                <p class="footer-quote">"Two souls with but a single thought,<br>two hearts that beat as one."</p>
+                <div class="ornament-divider"></div>
+                <h2 class="footer-names">Abhijeet <span>&</span> Samiksha</h2>
+                <p class="footer-date">12 · 07 · 2026</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
